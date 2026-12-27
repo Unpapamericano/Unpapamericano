@@ -1,10 +1,18 @@
 # Doncho Panayotov
 
-I work on data science and applied AI, with a focus on a practical question: **what evidence supports this result?** My projects use Python, SQL, and local-first applications to turn data into decisions people can inspect.
+I work on customer analytics and applied AI. I use SQL to define business metrics, Python to reconcile them against source records, and dashboards to show how a decision changes when the assumptions change. My portfolio connects data analysis, analytics engineering, business intelligence and data engineering with evidence-focused AI prototypes.
 
 [Explore my engineering portfolio](https://unpapamericano.github.io/engineering-portfolio/)
 
-## Selected work
+## Featured: Customer Retention Intelligence
+
+**Is 90 days without a purchase enough to call a buyer lost?** Across 1,067,371 original transaction lines, 2,462 of 5,249 eligible buyers (46.90%) repeated within 90 days. In cohorts followed through day 180, another 781 of 2,637 day-90 non-repeaters (29.62%) returned. That makes day 90 a useful review point, not evidence that a reminder caused a sale.
+
+The project includes DuckDB cohort queries, survival estimates, a time-separated model evaluation and 29 automated tests. Aggregate tables support BI reporting without distributing customer records.
+
+[Explore the live dashboard](https://unpapamericano.github.io/retail-retention-lab/) · [Inspect the source](https://github.com/Unpapamericano/retail-retention-lab) · [Read the technical methodology](https://github.com/Unpapamericano/retail-retention-lab/blob/main/docs/methodology.md)
+
+## Other selected work
 
 | Project | What to explore |
 | --- | --- |
