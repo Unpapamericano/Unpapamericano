@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220">
+  <title>Project brain — Research, Analytics and Systems</title>
+  <rect x="1" y="1" width="758" height="218" rx="19" fill="#fbf6ef" stroke="#d7c8c0" stroke-width="2"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M579 50C562 27 521 33 512 56C478 48 447 78 450 103C431 124 444 154 466 160C472 186 503 198 527 187C549 206 571 191 578 175C586 156 578 136 582 114C587 89 588 63 579 50Z" fill="#fffaf4" stroke="#9b7388" stroke-width="2"/>
+    <path d="M598 50C615 27 656 33 665 56C699 48 730 78 727 103C746 124 733 154 711 160C705 186 674 198 650 187C628 206 606 191 599 175C591 156 599 136 595 114C590 89 589 63 598 50Z" fill="#fffaf4" stroke="#9b7388" stroke-width="2"/>
+    <path d="M469 106Q508 87 543 138T630 108T708 97M496 151Q535 144 529 77T615 65Q624 77 630 108T681 159M543 138Q590 155 615 65" stroke="#b08f9d" stroke-width="2.3"/>
+    <path d="M496 151Q530 135 543 138Q592 146 630 108Q656 77 708 97" stroke="#70233e" stroke-width="3" stroke-dasharray="6 5"/>
+  </g>
+  <g stroke="#fffaf4" stroke-width="2.5">
+    <circle cx="469" cy="106" r="7" fill="#843f73"/><circle cx="529" cy="77" r="8" fill="#843f73"/>
+    <circle cx="496" cy="151" r="9" fill="#a94c29"/><circle cx="543" cy="138" r="9" fill="#843f73"/>
+    <circle cx="615" cy="65" r="7" fill="#21588a"/><circle cx="630" cy="108" r="9" fill="#21588a"/>
+    <circle cx="681" cy="159" r="7" fill="#16675d"/><circle cx="708" cy="97" r="9" fill="#16675d"/>
+  </g>
+  <g fill="#302637" font-family="system-ui, sans-serif">
+    <text x="38" y="59" fill="#70233e" font-size="19" font-weight="700" letter-spacing="3">DONCHO PANAYOTOV</text>
+    <text x="36" y="125" font-size="56" font-weight="760">Project brain</text>
+    <text x="38" y="172" fill="#554955" font-size="23">Research · Analytics · Systems</text>
+  </g>
+</svg>
